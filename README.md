@@ -31,6 +31,17 @@ Approved technical publications, demonstrations and evaluation reports will be a
 
 Commercial source code and unpublished research remain private.
 
+## Public portfolio
+
+| Repository | Documentation |
+| --- | --- |
+| [aCore](https://github.com/rafat12-cyber/acore-public) | [Product overview](https://github.com/rafat12-cyber/acore-public/blob/main/docs/product-overview.md) |
+| [COREX](https://github.com/rafat12-cyber/corex-ai) | [Product direction](https://github.com/rafat12-cyber/corex-ai/blob/main/docs/product-direction.md) |
+| [SalesCore AI](https://github.com/rafat12-cyber/salescore-ai) | [Customer lifecycle](https://github.com/rafat12-cyber/salescore-ai/blob/main/docs/customer-lifecycle.md) |
+| [ACIA](https://github.com/rafat12-cyber/acia-research-public) | [Publication standards](https://github.com/rafat12-cyber/acia-research-public/blob/main/docs/publication-standards.md) |
+| [AI Agent Benchmarks](https://github.com/rafat12-cyber/ai-agent-benchmarks) | [Proposed evaluation protocol](https://github.com/rafat12-cyber/ai-agent-benchmarks/blob/main/docs/evaluation-protocol.md) |
+| [AI System Designs](https://github.com/rafat12-cyber/ai-system-designs) | [Illustrative service design](https://github.com/rafat12-cyber/ai-system-designs/blob/main/examples/reliable-service-boundaries.md) |
+
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/mahmud-ibne-mizan-21387a2a1/) · [GitHub](https://github.com/rafat12-cyber) · [aCore product demo](https://acore-phnq.onrender.com/)
