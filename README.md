@@ -1,45 +1,36 @@
-# Rafat Mahmud
+<h1 align="center">Rafat Mahmud</h1>
+<p align="center"><strong>AI Founder · Applied AI Research · Business Technology</strong></p>
+<p align="center">Building intelligent systems for real-world business operations.</p>
+<p align="center"><a href="https://acore-phnq.onrender.com/">Explore aCore</a></p>
 
-**AI Founder · Applied AI Research · Intelligent Business Systems**
+## What I am building
 
-Building aCore — an AI-powered business operating system designed to connect customer engagement, sales, operations and business intelligence.
-
-[Product demo](https://acore-phnq.onrender.com/)
-
-## Projects
-
-| Project | Focus |
+| Initiative | Focus |
 | --- | --- |
-| **aCore** | AI-powered business operations, commerce integrations and workflow automation |
-| **COREX** | Unified AI interface and multi-provider LLM orchestration |
-| **SalesCore AI** | Autonomous sales and customer-service workflows with policy-aware escalation |
-| **ACIA** | Applied AI research and experimentation |
+| **aCore** | AI-powered business operating systems |
+| **COREX** | Unified AI experiences |
+| **SalesCore AI** | Intelligent sales and customer engagement |
+| **ACIA** | Applied AI research |
 
-These projects are under active development. Descriptions represent their focus and intended scope, not a claim that every planned capability is production-ready.
+These initiatives are under active development. Product descriptions reflect their focus, not a claim of complete production readiness.
 
-## Engineering and research interests
+## Research interests
 
-- Agentic AI and reliable tool execution
-- Multi-model routing, fallback and context engineering
-- LLM evaluation, latency and inference-cost optimization
-- Human oversight, permission boundaries and safe automation
-- Retail operations and commerce intelligence
-
-## Technical focus
-
-Node.js · PostgreSQL · API integrations · OpenAI · Anthropic · Gemini · DeepSeek
+- Reliable and efficient AI agents
+- Applied artificial intelligence for business
+- AI evaluation and responsible automation
+- Human oversight and system reliability
 
 ## Background
 
-My work combines hands-on e-commerce operations, digital marketing and software product development. I am interested in turning practical business problems into measurable, reliable AI workflows.
+My work combines e-commerce operations, digital marketing and software product development. I focus on translating practical business problems into measurable technology solutions.
 
-## Public research portfolio
+## Research and engineering portfolio
 
-This profile will serve as an index for public technical documentation, architecture notes and reproducible experiments. Evaluation results will be published with their methodology, limitations and supporting evidence.
+Approved technical publications, demonstrations and evaluation reports will be added as they become available. Research claims will distinguish measured findings from development objectives.
 
-Proprietary source code, customer data and credentials remain private.
+Commercial source code and unpublished research remain private.
 
 ## Connect
 
-- [GitHub](https://github.com/rafat12-cyber)
-- [aCore demo](https://acore-phnq.onrender.com/)
+[GitHub](https://github.com/rafat12-cyber) · [aCore product demo](https://acore-phnq.onrender.com/)
