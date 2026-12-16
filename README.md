@@ -1,7 +1,7 @@
 <h1 align="center">Mahmud (Rafat) Ibne Mizan</h1>
 <p align="center"><strong>Founder at aCore · AI & Business Technology</strong></p>
 <p align="center">Building intelligent systems for real-world business operations.</p>
-<p align="center"><a href="https://www.linkedin.com/in/mahmud-ibne-mizan-21387a2a1/">LinkedIn</a> · <a href="https://acore-phnq.onrender.com/">aCore Demo</a></p>
+<p align="center"><a href="https://www.linkedin.com/in/mahmud-ibne-mizan-21387a2a1/">LinkedIn</a> · <a href="https://useacore.com">aCORE website</a></p>
 
 ## About
 
@@ -31,6 +31,15 @@ Approved technical publications, demonstrations and evaluation reports will be a
 
 Commercial source code and unpublished research remain private.
 
+## aCORE ecosystem
+
+| Product | Official website | Public repository |
+|---|---|---|
+| aCORE — AI Business Operating System | [useacore.com](https://useacore.com) | [acore-public](https://github.com/rafat12-cyber/acore-public) |
+| COREX — AI Business Intelligence & Planning | [useacore.com/corex](https://useacore.com/corex) | [corex-ai](https://github.com/rafat12-cyber/corex-ai) |
+| SalesCore AI — Sales Intelligence & Customer Resolution | [useacore.com/salescore](https://useacore.com/salescore) | [salescore-ai](https://github.com/rafat12-cyber/salescore-ai) |
+| ACIA Research Lab — Applied AI Intelligence Architecture | Coming soon | [acia-research-public](https://github.com/rafat12-cyber/acia-research-public) |
+
 ## Public portfolio
 
 | Repository | Documentation |
@@ -44,4 +53,4 @@ Commercial source code and unpublished research remain private.
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/mahmud-ibne-mizan-21387a2a1/) · [GitHub](https://github.com/rafat12-cyber) · [aCore product demo](https://acore-phnq.onrender.com/)
+[LinkedIn](https://www.linkedin.com/in/mahmud-ibne-mizan-21387a2a1/) · [GitHub](https://github.com/rafat12-cyber) · [aCORE official website](https://useacore.com)
