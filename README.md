@@ -1,9 +1,13 @@
-<h1 align="center">Rafat Mahmud</h1>
-<p align="center"><strong>AI Founder · Applied AI Research · Business Technology</strong></p>
+<h1 align="center">Mahmud (Rafat) Ibne Mizan</h1>
+<p align="center"><strong>Founder at aCore · AI & Business Technology</strong></p>
 <p align="center">Building intelligent systems for real-world business operations.</p>
-<p align="center"><a href="https://acore-phnq.onrender.com/">Explore aCore</a></p>
+<p align="center"><a href="https://www.linkedin.com/in/mahmud-ibne-mizan-21387a2a1/">LinkedIn</a> · <a href="https://acore-phnq.onrender.com/">aCore Demo</a></p>
 
-## What I am building
+## About
+
+I am the founder of aCore, working at the intersection of artificial intelligence, e-commerce, software development and business operations. My professional background includes IT management, web development, digital marketing and business leadership. My educational background includes North South University.
+
+## Current initiatives
 
 | Initiative | Focus |
 | --- | --- |
@@ -12,18 +16,14 @@
 | **SalesCore AI** | Intelligent sales and customer engagement |
 | **ACIA** | Applied AI research |
 
-These initiatives are under active development. Product descriptions reflect their focus, not a claim of complete production readiness.
+These initiatives are under active development. Descriptions reflect their focus, not a claim of complete production readiness.
 
-## Research interests
+## Professional focus
 
+- AI product strategy and business process automation
+- Software systems and e-commerce technology
 - Reliable and efficient AI agents
-- Applied artificial intelligence for business
 - AI evaluation and responsible automation
-- Human oversight and system reliability
-
-## Background
-
-My work combines e-commerce operations, digital marketing and software product development. I focus on translating practical business problems into measurable technology solutions.
 
 ## Research and engineering portfolio
 
@@ -33,4 +33,4 @@ Commercial source code and unpublished research remain private.
 
 ## Connect
 
-[GitHub](https://github.com/rafat12-cyber) · [aCore product demo](https://acore-phnq.onrender.com/)
+[LinkedIn](https://www.linkedin.com/in/mahmud-ibne-mizan-21387a2a1/) · [GitHub](https://github.com/rafat12-cyber) · [aCore product demo](https://acore-phnq.onrender.com/)
